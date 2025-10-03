@@ -1,0 +1,122 @@
+
+h2{
+    color:rgb(17, 39, 87);
+     text-align: center;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:0;
+    background-color: #ffffff;
+    color:#000000;
+}
+header{
+    text-align: center;
+    background-color: rgb(12, 14, 15);
+    color: #006eff;
+    padding: 20px 0;
+    font-size: 28px;
+    text-shadow: 2px 2px 5px #8ac4db;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+}
+nav ul{
+    list-style:none;
+
+    margin: 0;
+    padding: 0;
+    display: flex;
+  
+    gap: 20px;
+}
+nav ul li {
+  display: inline;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover{
+    color: rgba(2, 128, 2, 0.87);/*cambia de color al pausar el cursor*/
+}
+ 
+nav form {
+    display: flex;
+    gap: 5px;
+    }
+nav input[type="search"]{
+    padding: 5px;
+    border:none;
+    border-radius: 5px;
+}
+nav input[tipe="submit"]{
+    background-color: #413434;
+    color: #bed1e6;
+    border: none;
+    border-radius: 5px;
+    padding:5px 10px;
+    cursor: pointer;
+}
+nav input[tipe="submit"]:hover{
+    background-color: #000000;
+
+}
+main{
+    display: flex;
+    margin: 20px;
+    gap:20px;
+}
+article{
+    flex: 3;
+    background-color: #95bdeb;
+    padding: 20px;
+    border: 1px;
+}
+article h2{
+    font-family:'Montserrat', sans-serif;
+    text-align: center;
+    font-size: 24px;
+    color: #0A1F44;
+
+}
+article h3{
+    color: #1B4F72;
+    margin-top: 15px;
+}
+aside{
+    flex:1;
+    background-color: #34495E;
+    padding: 20px;
+    border-radius: 8px;
+}
+aside h2 {
+    color: #eeeff0;
+}
+aside ul{
+    list-style: disc;
+    padding-left: 20px;
+
+}
+aside ul li a{
+    text-decoration: none;
+    color: rgb(226, 226, 226);
+}
+aside ul li a:hover{
+  color: #4d1200;
+}
+footer{
+    background-color: rgb(14, 14, 14);
+    color: #000000;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
